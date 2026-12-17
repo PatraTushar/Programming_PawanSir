@@ -6,7 +6,7 @@ public class LeftRotation {
 
     static void rotateOnce(int[] arr) {
 
-        int n = arr.length - 1;
+        int n = arr.length ;
 
         int temp = arr[0];
 
