@@ -5,9 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="521f77e5-929f-4d39-af3b-d8d2175bd8f4" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/Programming/ArrayRotation/LeftRotateI.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Programming/ArrayRotation/RightRotationI.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Programming/ArrayRotation/bubbleSort.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Programming/ArrayRotation/bubbleSort.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,7 +34,9 @@
     </option>
   </component>
   <component name="ProjectId" id="3NbCy9cTBP197hKGmDMYcLrthQH" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="showLibraryContents" value="true" />
   </component>
@@ -46,35 +47,9 @@
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;
   }
 }</component>
-  <component name="RunManager" selected="Application.RightRotationI">
+  <component name="RunManager" selected="Application.bubbleSort">
     <configuration name="LeftRotateI" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Programming.ArrayRotation.LeftRotateI" />
-      <module name="JavaProgramming_PawanSir" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="Programming.ArrayRotation.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="NLeftRotate" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Programming.ArrayRotation.NLeftRotate" />
-      <module name="JavaProgramming_PawanSir" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="Programming.ArrayRotation.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="NRightRotate" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Programming.ArrayRotation.NRightRotate" />
       <module name="JavaProgramming_PawanSir" />
       <extension name="coverage">
         <pattern>
@@ -99,8 +74,34 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="rightRotation" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Programming.ArrayRotation.rightRotation" />
+    <configuration name="bubbleSort" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Programming.ArrayRotation.bubbleSort" />
+      <module name="JavaProgramming_PawanSir" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Programming.ArrayRotation.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="sortInAscending" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Programming.ArrayRotation.sortInAscending" />
+      <module name="JavaProgramming_PawanSir" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Programming.ArrayRotation.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="sortInDescending" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Programming.ArrayRotation.sortInDescending" />
       <module name="JavaProgramming_PawanSir" />
       <extension name="coverage">
         <pattern>
@@ -114,11 +115,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.bubbleSort" />
+        <item itemvalue="Application.sortInDescending" />
+        <item itemvalue="Application.sortInAscending" />
         <item itemvalue="Application.RightRotationI" />
         <item itemvalue="Application.LeftRotateI" />
-        <item itemvalue="Application.NRightRotate" />
-        <item itemvalue="Application.rightRotation" />
-        <item itemvalue="Application.NLeftRotate" />
       </list>
     </recent_temporary>
   </component>
