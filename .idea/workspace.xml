@@ -6,7 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="521f77e5-929f-4d39-af3b-d8d2175bd8f4" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Programming/ArrayRotation/copyingElementInArray.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Programming/ArrayRotation/copyingElementInArray.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -47,7 +46,20 @@
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;
   }
 }</component>
-  <component name="RunManager" selected="Application.Q3">
+  <component name="RunManager" selected="Application.Programming.DuplicateElements.Q1">
+    <configuration name="Programming.DuplicateElements.Q1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Programming.DuplicateElements.Q1" />
+      <module name="JavaProgramming_PawanSir" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Programming.DuplicateElements.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="Q1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Programming.SplitingTheArray.Q1" />
       <module name="JavaProgramming_PawanSir" />
@@ -87,19 +99,6 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="copyingElementInArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Programming.ArrayRotation.copyingElementInArray" />
-      <module name="JavaProgramming_PawanSir" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="Programming.ArrayRotation.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <configuration name="mergingArrayElements" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Programming.ArrayRotation.mergingArrayElements" />
       <module name="JavaProgramming_PawanSir" />
@@ -115,11 +114,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.Programming.DuplicateElements.Q1" />
         <item itemvalue="Application.Q3" />
         <item itemvalue="Application.Q2" />
         <item itemvalue="Application.Q1" />
         <item itemvalue="Application.mergingArrayElements" />
-        <item itemvalue="Application.copyingElementInArray" />
       </list>
     </recent_temporary>
   </component>
