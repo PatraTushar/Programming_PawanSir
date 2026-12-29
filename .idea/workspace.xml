@@ -46,13 +46,13 @@
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;
   }
 }</component>
-  <component name="RunManager" selected="Application.Programming.DuplicateElements.Q1">
-    <configuration name="Programming.DuplicateElements.Q1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Programming.DuplicateElements.Q1" />
+  <component name="RunManager" selected="Application.coachDivide">
+    <configuration name="Combination" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ScenarioBased.Combination" />
       <module name="JavaProgramming_PawanSir" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Programming.DuplicateElements.*" />
+          <option name="PATTERN" value="ScenarioBased.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -60,12 +60,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Q1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Programming.SplitingTheArray.Q1" />
+    <configuration name="GiftShop" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ScenarioBased.GiftShop" />
       <module name="JavaProgramming_PawanSir" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Programming.SplitingTheArray.*" />
+          <option name="PATTERN" value="ScenarioBased.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -73,12 +73,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Q2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Programming.SplitingTheArray.Q2" />
+    <configuration name="PeopleInQueue" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ScenarioBased.PeopleInQueue" />
       <module name="JavaProgramming_PawanSir" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Programming.SplitingTheArray.*" />
+          <option name="PATTERN" value="ScenarioBased.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -86,12 +86,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Q3" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Programming.SplitingTheArray.Q3" />
+    <configuration name="coachDivide" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ScenarioBased.coachDivide" />
       <module name="JavaProgramming_PawanSir" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Programming.SplitingTheArray.*" />
+          <option name="PATTERN" value="ScenarioBased.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -99,12 +99,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="mergingArrayElements" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Programming.ArrayRotation.mergingArrayElements" />
+    <configuration name="finishingTime" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ScenarioBased.finishingTime" />
       <module name="JavaProgramming_PawanSir" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Programming.ArrayRotation.*" />
+          <option name="PATTERN" value="ScenarioBased.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -114,11 +114,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.Programming.DuplicateElements.Q1" />
-        <item itemvalue="Application.Q3" />
-        <item itemvalue="Application.Q2" />
-        <item itemvalue="Application.Q1" />
-        <item itemvalue="Application.mergingArrayElements" />
+        <item itemvalue="Application.coachDivide" />
+        <item itemvalue="Application.Combination" />
+        <item itemvalue="Application.finishingTime" />
+        <item itemvalue="Application.PeopleInQueue" />
+        <item itemvalue="Application.GiftShop" />
       </list>
     </recent_temporary>
   </component>
