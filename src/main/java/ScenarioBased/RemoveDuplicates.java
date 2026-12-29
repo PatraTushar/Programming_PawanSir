@@ -24,7 +24,7 @@ public class RemoveDuplicates {
 
         }
 
-        int[] res = new int[count];
+        int[] res = new int[n-count];
         int p = 0;
 
         for (int i = 0; i < n; i++) {
