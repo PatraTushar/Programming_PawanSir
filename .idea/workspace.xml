@@ -5,7 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="521f77e5-929f-4d39-af3b-d8d2175bd8f4" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ScenarioBased/RemoveDuplicates.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ScenarioBased/RemoveDuplicates.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -46,7 +46,7 @@
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;
   }
 }</component>
-  <component name="RunManager" selected="Application.coachDivide">
+  <component name="RunManager" selected="Application.RemoveDuplicates">
     <configuration name="Combination" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="ScenarioBased.Combination" />
       <module name="JavaProgramming_PawanSir" />
@@ -60,8 +60,8 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="GiftShop" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="ScenarioBased.GiftShop" />
+    <configuration name="PeopleInQueue" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ScenarioBased.PeopleInQueue" />
       <module name="JavaProgramming_PawanSir" />
       <extension name="coverage">
         <pattern>
@@ -73,8 +73,8 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="PeopleInQueue" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="ScenarioBased.PeopleInQueue" />
+    <configuration name="RemoveDuplicates" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ScenarioBased.RemoveDuplicates" />
       <module name="JavaProgramming_PawanSir" />
       <extension name="coverage">
         <pattern>
@@ -114,11 +114,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.RemoveDuplicates" />
         <item itemvalue="Application.coachDivide" />
         <item itemvalue="Application.Combination" />
         <item itemvalue="Application.finishingTime" />
         <item itemvalue="Application.PeopleInQueue" />
-        <item itemvalue="Application.GiftShop" />
       </list>
     </recent_temporary>
   </component>
