@@ -46,13 +46,39 @@
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;
   }
 }</component>
-  <component name="RunManager" selected="Application.Q2">
+  <component name="RunManager" selected="Application.Programming.MaxAndMin.Q2">
     <configuration name="CardDrawn" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="ScenarioBased.CardDrawn" />
       <module name="JavaProgramming_PawanSir" />
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="ScenarioBased.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Programming.MaxAndMin.Q1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Programming.MaxAndMin.Q1" />
+      <module name="JavaProgramming_PawanSir" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Programming.MaxAndMin.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Programming.MaxAndMin.Q2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Programming.MaxAndMin.Q2" />
+      <module name="JavaProgramming_PawanSir" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Programming.MaxAndMin.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -86,39 +112,13 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="RemoveDuplicates" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="ScenarioBased.RemoveDuplicates" />
-      <module name="JavaProgramming_PawanSir" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="ScenarioBased.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="TeamScore" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="ScenarioBased.TeamScore" />
-      <module name="JavaProgramming_PawanSir" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="ScenarioBased.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.Programming.MaxAndMin.Q2" />
+        <item itemvalue="Application.Programming.MaxAndMin.Q1" />
         <item itemvalue="Application.Q2" />
         <item itemvalue="Application.Q1" />
         <item itemvalue="Application.CardDrawn" />
-        <item itemvalue="Application.TeamScore" />
-        <item itemvalue="Application.RemoveDuplicates" />
       </list>
     </recent_temporary>
   </component>
